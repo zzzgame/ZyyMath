@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ZyyMath/ZyyMath.vcxproj" Id="e819b78f-51fd-40b3-afa3-e13bbefa98e3" />
+</Solution>
